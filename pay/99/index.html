@@ -37,9 +37,9 @@ How to customize this page for a specific $99 service:
 <main id="main">
 <div class="pagehead"><div class="wrap">
 <span class="eyebrow">KLC Automation</span>
-<h1>A one-time $99 payment.</h1>
+<h1 id="pay-headline">A one-time $99 payment.</h1>
 <p class="lede">Pay $99 to KLC Automation for this service. Questions? Call or text <a href="tel:+15027057233">502.705.7233</a> or email <a href="mailto:jacob@klcautomation.net">jacob@klcautomation.net</a>.</p>
-<div class="actions"><a class="btn" href="/pay/99/go/">Pay $99</a></div>
+<div class="actions"><a class="btn" id="pay-btn" href="/pay/99/go/">Pay $99</a></div>
 </div></div>
 </main>
 <footer><div class="wrap">
@@ -50,6 +50,21 @@ How to customize this page for a specific $99 service:
 </div>
 <div class="legal"><span>© <span data-year>2026</span> KLC Automation LLC</span></div>
 </div></footer>
+<script>
+(function () {
+  var raw = new URLSearchParams(window.location.search).get("for");
+  if (raw == null) return;
+  var cleaned = String(raw).replace(/[^A-Za-z0-9 &'.,-]/g, "").replace(/\s+/g, " ").trim().slice(0, 60);
+  if (!cleaned) return;
+  var headline = document.getElementById("pay-headline");
+  if (headline) headline.textContent = "$99 \u2013 " + cleaned;
+  var slug = cleaned.replace(/[^A-Za-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 200);
+  var btn = document.getElementById("pay-btn");
+  if (btn && slug) {
+    btn.setAttribute("href", "/pay/99/go/?client_reference_id=" + encodeURIComponent(slug));
+  }
+})();
+</script>
 <script src="/assets/site.js" defer></script>
 </body>
 </html>
