@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /pay/marketplace/
+Disallow: /pay/99/
 Sitemap: https://klcautomation.net/sitemap.xml
