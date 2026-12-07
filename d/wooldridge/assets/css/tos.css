@@ -1,0 +1,42 @@
+/* Transportation O.S. additions on top of the recruiting app.css */
+.side nav a{position:relative}
+.side nav a .step{font-style:normal;font-size:10px;font-weight:800;background:#23272c;color:var(--orange);border-radius:9px;padding:1px 6px;margin-right:6px}
+.side nav a .badge-n{font-style:normal;margin-left:auto;background:var(--orange);color:#111;border-radius:10px;padding:0 7px;font-size:11px;font-weight:800}
+.subnav{display:flex;flex-direction:column;margin:-2px 0 6px 34px;border-left:2px solid #23272c}
+.subnav a{font-size:12.5px !important;padding:5px 10px !important;color:#aeb5bd !important}
+.subnav a.on{color:#fff !important;font-weight:700}
+.whoami{margin-top:14px;font-size:13px;color:#fff;border-top:1px solid #1b1e22;padding-top:10px}
+.whoami small{display:block;color:var(--gray);font-size:11px}
+.flow{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.flow a{flex:1;min-width:150px;background:#15181b;border:1px solid #23272c;border-radius:12px;padding:12px;color:#fff;text-decoration:none}
+.flow a b{display:block;font-size:22px;color:var(--orange)}
+.flow a span{font-size:12px;color:var(--gray)}
+.flow a small{display:block;font-size:10px;color:#6c747c;letter-spacing:.08em;text-transform:uppercase}
+.todo{border:1px dashed #5d646c;border-radius:10px;padding:10px 12px;color:#cfd4d9;font-size:13px;margin:8px 0}
+.todo b{color:#ffb27f}
+.money{font-variant-numeric:tabular-nums;text-align:right}
+.preview{white-space:pre-wrap;background:#0f1113;border:1px solid #23272c;border-radius:8px;padding:10px;font-size:12.5px;max-height:320px;overflow:auto;color:#dfe3e7}
+.pill.pending{background:#3a2a10;color:#ffb27f}.pill.executed,.pill.approved{background:#123322;color:#7ee2a8}.pill.rejected,.pill.failed{background:#3a1416;color:#ff9a9e}
+.inline{display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap}
+.driverapp .section{max-width:640px;margin:0 auto}
+.dcardx{background:#15181b;border:1px solid #23272c;border-radius:14px;padding:14px;margin:10px 0;color:#fff}
+.dcardx h3{margin:0 0 6px}
+.dcardx .f,.dcardx input{font-size:16px}
+/* aliases so new TOS modules match the recruiting admin look */
+.adm .card{background:#121417;border:1px solid #23272c;border-radius:14px;padding:16px;margin-bottom:14px;min-width:0}
+.adm .card h2{font-size:14px;text-transform:uppercase;letter-spacing:1.3px;color:#aeb5bd;margin:0 0 12px}
+.adm .card h3{font-size:13px;color:#cfd4d9;margin:10px 0 6px}
+.cardhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}.cardhead h2{margin:0 !important}
+table.tbl{width:100%;border-collapse:collapse;font-size:13.5px}
+table.tbl th{text-align:left;color:#8b939c;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:1px;border-bottom:1px solid #23272c;padding:8px}
+table.tbl td{border-bottom:1px solid #1b1e22;padding:9px 8px;vertical-align:top}
+.tablewrap{overflow-x:auto}
+.okbox{background:rgba(47,191,113,.12);border:1px solid #2fbf71;color:#a9f0c8;padding:10px 12px;border-radius:10px;margin-bottom:12px}
+.errbox{background:rgba(229,72,77,.12);border:1px solid #e5484d;color:#ffb3b5;padding:10px 12px;border-radius:10px;margin-bottom:12px}
+.btn.ghost{background:#23272c;color:#e6e9ec}
+.stack{display:flex;flex-direction:column;gap:10px}
+.stack label,.row2 label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:#aeb5bd;font-weight:700}
+.adm main input:not([type=checkbox]):not([type=radio]):not([type=hidden]),.adm main select,.adm main textarea,.driverapp input:not([type=checkbox]),.driverapp textarea{background:#0c0d0f;border:1px solid #31363d;color:#fff;border-radius:8px;padding:9px 10px;font-size:14px;font-family:inherit}
+details summary{cursor:pointer;color:#ffb27f;font-weight:700;margin:10px 0}
+.muted{color:#8b939c}.small{font-size:12px}.big{font-size:18px}
+.adm main code{background:#1b1e22;padding:1px 5px;border-radius:5px}

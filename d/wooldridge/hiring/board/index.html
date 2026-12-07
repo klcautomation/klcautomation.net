@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hiring board · Wooldridge demo</title>
+<meta name="robots" content="noindex, nofollow"><meta name="copyright" content="KLC Automation LLC"><meta name="theme-color" content="#0a0a0b"><link rel="stylesheet" href="/d/wooldridge/assets/css/demo.css"><link rel="stylesheet" href="/d/wooldridge/assets/css/hire-demo.css"><style id="demo-css">
+.dm-bar{position:sticky;top:0;z-index:9999;display:flex;flex-wrap:wrap;align-items:stretch;gap:0;background:#0a0a0b;border-bottom:2px solid #f26a1b;font:600 12px/1.2 "Barlow Condensed","Arial Narrow",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#e9e7e3;max-width:100vw;box-sizing:border-box}
+.dm-bar *{box-sizing:border-box}
+.dm-msg b{margin-right:.35em}
+.adm>.dm-bar{grid-column:1/-1;align-self:start}.adm:has(>.dm-bar){grid-template-rows:auto 1fr;padding-top:0}@media(min-width:901px){.adm:has(>.dm-bar) .side{top:56px;height:calc(100vh - 56px)}}
+.k-poster .vc{display:none}
+.dm-tag{background:#f26a1b;color:#0a0a0b;font-weight:800;padding:8px 10px;letter-spacing:.16em;display:flex;align-items:center}
+.dm-msg{padding:8px 10px;display:flex;align-items:center;color:#c9c6c0;flex:1 1 180px;min-width:0}
+.dm-msg b{color:#fff;font-weight:700}
+.dm-links{display:flex;flex-wrap:wrap;align-items:stretch}
+.dm-links a,.dm-links summary,.dm-links button{display:flex;align-items:center;padding:8px 10px;color:#e9e7e3;text-decoration:none;border-left:1px solid #26282c;background:none;border-top:0;border-right:0;border-bottom:0;font:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer;list-style:none;min-height:34px}
+.dm-links summary::-webkit-details-marker{display:none}
+.dm-links a:hover,.dm-links summary:hover,.dm-links button:hover{color:#f26a1b}
+.dm-links a.dm-hot{color:#f26a1b}
+.dm-roles{position:relative}
+.dm-roles[open] .dm-menu{display:block}
+.dm-menu{display:none;position:absolute;right:0;top:100%;background:#111214;border:1px solid #26282c;border-top:2px solid #f26a1b;min-width:230px;z-index:10000}
+.dm-menu form{margin:0}
+.dm-menu button{width:100%;border-left:0 !important;border-bottom:1px solid #26282c !important;justify-content:flex-start;padding:12px 14px !important;font-size:13px}
+.dm-tour{background:#111214;border-left:3px solid #f26a1b !important}
+@media (max-width:640px){.dm-msg{flex-basis:100%;order:3;border-top:1px solid #26282c;font-size:11px}.dm-links{flex:1;justify-content:flex-end}.dm-menu{right:0;left:auto}}
+@media print{.dm-bar{display:none}}
+</style></head><body class="dmx hd "><div class="dm-bar" role="note"><span class="dm-tag">Demo</span><span class="dm-msg"><b>Sample data.</b> Nothing is really sent or charged.</span><span class="dm-links"><a href="/d/wooldridge/">Demo home</a><details class="dm-roles"><summary>Switch role ▾</summary><div class="dm-menu"><form data-go="/d/wooldridge/hiring/board/" onsubmit="return false"><input type="hidden" name="next" value="/demo/hiring/board"><button>Owner</button></form><form data-go="/d/wooldridge/hiring/board/" onsubmit="return false"><input type="hidden" name="next" value="/demo/hiring/board"><button>Office</button></form><form data-go="/d/wooldridge/hiring/board/" onsubmit="return false"><input type="hidden" name="next" value="/demo/hiring/board"><button>Dispatcher</button></form><form data-go="/d/wooldridge/hiring/board/" onsubmit="return false"><input type="hidden" name="next" value="/demo/hiring/board"><button>KLC Admin (2nd approver)</button></form><form data-go="/d/wooldridge/hiring/board/" onsubmit="return false"><input type="hidden" name="next" value="/demo/hiring/board"><button>Driver</button></form><form data-go="/d/wooldridge/hiring/board/" onsubmit="return false"><input type="hidden" name="next" value="/demo/hiring/board"><button>Sales (car lot)</button></form><form data-go="/d/wooldridge/lot/site/" onsubmit="return false"><button>Car buyer (signed out)</button></form></div></details><a class="dm-hot" href="/d/wooldridge/note/">Feedback</a></span></div>
+<main class="dmx-main hd-wide"><nav class="hd-nav" aria-label="Hiring demo"><a href="/d/wooldridge/hiring/">Overview</a><a href="/d/wooldridge/hiring/apply/">Phone form</a><a href="/d/wooldridge/hiring/board/" class="on" aria-current="page">Office board</a></nav>
+<div class="hd-head"><div><div class="dmx-eye">Office · driver pipeline</div><h1 class="dmx-h">Hiring <em>board</em></h1></div>
+<div class="hd-stats"><div><b>9</b><span>In play</span></div><div><b>3</b><span>Screened out</span></div><div><b>0</b><span>Ready to seat</span></div><div><b>1</b><span>Seated</span></div></div></div>
+
+<div class="hd-board"><section class="hd-col" id="new" aria-label="New">
+<header><h3>New</h3><b>2</b></header><p class="hd-say">Just applied. Office calls or texts them back.</p>
+<article class="hd-card">
+<a class="hd-cname" href="/d/wooldridge/note/">Travis M.</a>
+<div class="hd-chips"><span class="hd-chip ok">Manual: yes</span><span class="hd-chip ">Class A</span><span class="hd-chip ">Facebook</span></div>
+<div class="hd-prog"><span class="hd-bar" title="0 of 6 docs in"><i style="width:0%"></i></span><span class="hd-barn">0/6 docs</span></div>
+<div class="hd-cfoot"><span>Today</span><form data-note="1" onsubmit="return false"><input type="hidden" name="to" value="screened"><input type="hidden" name="back" value="board"><button class="hd-adv" aria-label="Move Travis M. to Screened">Screened →</button></form></div>
+</article><article class="hd-card">
+<a class="hd-cname" href="/d/wooldridge/note/">Kevin S.</a>
+<div class="hd-chips"><span class="hd-chip warn">Manual: rusty</span><span class="hd-chip ">Class A</span><span class="hd-chip ">Facebook</span></div>
+<div class="hd-prog"><span class="hd-bar" title="0 of 6 docs in"><i style="width:0%"></i></span><span class="hd-barn">0/6 docs</span></div>
+<div class="hd-cfoot"><span>1 day ago</span><form data-note="1" onsubmit="return false"><input type="hidden" name="to" value="screened"><input type="hidden" name="back" value="board"><button class="hd-adv" aria-label="Move Kevin S. to Screened">Screened →</button></form></div>
+</article></section><section class="hd-col" id="screened" aria-label="Screened">
+<header><h3>Screened</h3><b>2</b></header><p class="hd-say">Passed the phone screen. Can drive a 10-speed.</p>
+<article class="hd-card">
+<a class="hd-cname" href="/d/wooldridge/note/">Dale R.</a>
+<div class="hd-chips"><span class="hd-chip ok">Manual: yes</span><span class="hd-chip ">Class A</span><span class="hd-chip ">Referral</span></div>
+<div class="hd-prog"><span class="hd-bar" title="1 of 6 docs in"><i style="width:17%"></i></span><span class="hd-barn">1/6 docs</span></div>
+<div class="hd-cfoot"><span>1 day ago</span><form data-note="1" onsubmit="return false"><input type="hidden" name="to" value="interview"><input type="hidden" name="back" value="board"><button class="hd-adv" aria-label="Move Dale R. to Interview / Road test">Interview / Road test →</button></form></div>
+</article><article class="hd-card">
+<a class="hd-cname" href="/d/wooldridge/note/">Marcus T.</a>
+<div class="hd-chips"><span class="hd-chip ok">Manual: yes</span><span class="hd-chip ">Class A</span><span class="hd-chip ">Facebook</span></div>
+<div class="hd-prog"><span class="hd-bar" title="1 of 6 docs in"><i style="width:17%"></i></span><span class="hd-barn">1/6 docs</span></div>
+<div class="hd-cfoot"><span>2 days ago</span><form data-note="1" onsubmit="return false"><input type="hidden" name="to" value="interview"><input type="hidden" name="back" value="board"><button class="hd-adv" aria-label="Move Marcus T. to Interview / Road test">Interview / Road test →</button></form></div>
+</article></section><section class="hd-col" id="interview" aria-label="Interview / Road test">
+<header><h3>Interview / Road test</h3><b>2</b></header><p class="hd-say">Booked to meet the owner and drive a manual in the yard.</p>
+<article class="hd-card">
+<a class="hd-cname" href="/d/wooldridge/note/">Bobby J.</a>
+<div class="hd-chips"><span class="hd-chip ok">Manual: yes</span><span class="hd-chip ">Class A</span><span class="hd-chip ">Yard sign</span></div>
+<div class="hd-prog"><span class="hd-bar" title="2 of 6 docs in"><i style="width:33%"></i></span><span class="hd-barn">2/6 docs</span></div>
+<div class="hd-cfoot"><span>2 days ago</span><form data-note="1" onsubmit="return false"><input type="hidden" name="to" value="docs"><input type="hidden" name="back" value="board"><button class="hd-adv" aria-label="Move Bobby J. to Docs">Docs →</button></form></div>
+</article><article class="hd-card">
+<a class="hd-cname" href="/d/wooldridge/note/">Luis G.</a>
+<div class="hd-chips"><span class="hd-chip ok">Manual: yes</span><span class="hd-chip ">Class A</span><span class="hd-chip ">Facebook</span></div>
+<div class="hd-prog"><span class="hd-bar" title="1 of 6 docs in"><i style="width:17%"></i></span><span class="hd-barn">1/6 docs</span></div>
+<div class="hd-cfoot"><span>3 days ago</span><form data-note="1" onsubmit="return false"><input type="hidden" name="to" value="docs"><input type="hidden" name="back" value="board"><button class="hd-adv" aria-label="Move Luis G. to Docs">Docs →</button></form></div>
+</article></section><section class="hd-col" id="docs" aria-label="Docs">
+<header><h3>Docs</h3><b>2</b></header><p class="hd-say">Collecting the paperwork before a seat.</p>
+<article class="hd-card">
+<a class="hd-cname" href="/d/wooldridge/note/">Ron H.</a>
+<div class="hd-chips"><span class="hd-chip ok">Manual: yes</span><span class="hd-chip ">Class A</span><span class="hd-chip ">Facebook</span></div>
+<div class="hd-prog"><span class="hd-bar" title="3 of 6 docs in"><i style="width:50%"></i></span><span class="hd-barn">3/6 docs</span></div>
+<div class="hd-cfoot"><span>4 days ago</span><form data-note="1" onsubmit="return false"><input type="hidden" name="to" value="hired"><input type="hidden" name="back" value="board"><button class="hd-adv" aria-label="Move Ron H. to Hired / Seated">Hired / Seated →</button></form></div>
+</article><article class="hd-card">
+<a class="hd-cname" href="/d/wooldridge/note/">Shane B.</a>
+<div class="hd-chips"><span class="hd-chip ok">Manual: yes</span><span class="hd-chip ">Class A</span><span class="hd-chip ">Indeed</span></div>
+<div class="hd-prog"><span class="hd-bar" title="5 of 6 docs in"><i style="width:83%"></i></span><span class="hd-barn">5/6 docs</span></div>
+<div class="hd-cfoot"><span>5 days ago</span><form data-note="1" onsubmit="return false"><input type="hidden" name="to" value="hired"><input type="hidden" name="back" value="board"><button class="hd-adv" aria-label="Move Shane B. to Hired / Seated">Hired / Seated →</button></form></div>
+</article></section><section class="hd-col" id="hired" aria-label="Hired / Seated">
+<header><h3>Hired / Seated</h3><b>1</b></header><p class="hd-say">All docs in. In a truck.</p>
+<article class="hd-card">
+<a class="hd-cname" href="/d/wooldridge/note/">Derek W.</a>
+<div class="hd-chips"><span class="hd-chip ok">Manual: yes</span><span class="hd-chip ">Class A</span><span class="hd-chip ">Referral</span></div>
+<div class="hd-prog"><span class="hd-bar" title="6 of 6 docs in"><i style="width:100%"></i></span><span class="hd-barn">6/6 docs</span></div>
+<div class="hd-cfoot"><span>7 days ago</span></div>
+</article></section><section class="hd-col hd-out" id="out" aria-label="Screened out">
+<header><h3>Screened out</h3><b>3</b></header><p class="hd-say">Doesn't fit this job. Kept on file.</p>
+<article class="hd-card">
+<a class="hd-cname" href="/d/wooldridge/note/">Chris P.</a>
+<div class="hd-chips"><span class="hd-chip bad">No manual</span><span class="hd-chip ">Class A</span><span class="hd-chip ">Facebook</span></div>
+<p class="hd-why">Can't drive a manual. Every truck is a 10-speed.</p>
+<div class="hd-cfoot"><span>1 day ago</span></div>
+</article><article class="hd-card">
+<a class="hd-cname" href="/d/wooldridge/note/">Tony L.</a>
+<div class="hd-chips"><span class="hd-chip ok">Manual: yes</span><span class="hd-chip bad">Class B</span><span class="hd-chip ">Facebook</span></div>
+<p class="hd-why">No Class A CDL.</p>
+<div class="hd-cfoot"><span>2 days ago</span></div>
+</article><article class="hd-card">
+<a class="hd-cname" href="/d/wooldridge/note/">Jamal K.</a>
+<div class="hd-chips"><span class="hd-chip bad">No manual</span><span class="hd-chip ">Class A</span><span class="hd-chip ">Facebook</span></div>
+<p class="hd-why">Can't drive a manual. Every truck is a 10-speed.</p>
+<div class="hd-cfoot"><span>Today</span></div>
+</article></section></div>
+<div class="dmx-row"><a class="dmx-sm" href="/d/wooldridge/hiring/apply/">+ Add yourself from the phone form</a><a class="dmx-sm" href="/d/wooldridge/hiring/">Hiring demo</a></div>
+<p class="dmx-note">Sample drivers with made-up names and 555 numbers. Your changes are only visible to you and clear when the demo resets.</p>
+</main>
+<footer class="dmx-foot">Wooldridge Construction Group · 15002 Railroad St., Memphis, IN 47143<br>Transportation O.S. · Built by KLC Works · demo with sample data</footer><div class="klc-legal" style="display:block;box-sizing:border-box;width:100%;margin:0;padding:10px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid rgba(255,255,255,.06);background:transparent;color:#8a8780;font:400 12px/1.45 'Barlow Condensed','Arial Narrow',sans-serif;letter-spacing:.03em;text-align:center;text-transform:none;overflow-wrap:break-word">© 2026 KLC Automation LLC. Confidential demo. Proprietary software, not for copying or redistribution.</div><script>
+(function(){
+  var NOTE = "/d/wooldridge/note/";
+  function toast(t){
+    var el = document.getElementById('klc-static-note');
+    if(!el){ el = document.createElement('div'); el.id='klc-static-note';
+      el.style.cssText='position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:99999;max-width:92vw;background:#111;color:#fff;border:2px solid #ff6a00;padding:12px 16px;font:600 15px/1.35 Barlow,Arial,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.5)';
+      document.body.appendChild(el); }
+    el.innerHTML = t; el.style.display='block';
+    clearTimeout(el._t); el._t = setTimeout(function(){ el.style.display='none'; }, 5000);
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('button'); if (!b) return;
+    var f = b.form || (b.closest && b.closest('form')); if (!f) return;
+    if (f.hasAttribute('data-go')) { e.preventDefault(); location.href = f.getAttribute('data-go'); return; }
+    if (f.hasAttribute('data-note')) { e.preventDefault(); toast('This is a saved demo copy, so nothing is submitted or saved here. <a href="' + NOTE + '" style="color:#ff6a00">More</a>'); }
+  }, true);
+  document.addEventListener('submit', function(e){
+    var f = e.target; e.preventDefault();
+    if (f.hasAttribute('data-go')) { location.href = f.getAttribute('data-go'); return; }
+    toast('This is a saved demo copy, so nothing is submitted or saved here. <a href="' + NOTE + '" style="color:#ff6a00">More</a>');
+  }, true);
+  document.addEventListener('change', function(e){
+    var t = e.target;
+    if (t && (t.matches('select.stagesel') || (t.form && t.form.hasAttribute('data-note') && t.tagName==='SELECT' && t.hasAttribute('onchange')))) {
+      toast('This is a saved demo copy, so changes are not saved here.');
+    }
+  }, true);
+})();
+</script>
+</body></html>

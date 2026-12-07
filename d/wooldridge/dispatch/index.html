@@ -1,0 +1,131 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dispatch board · Transportation O.S.</title>
+<meta name="theme-color" content="#0b0c0e">
+
+<link rel="stylesheet" href="/d/wooldridge/assets/css/app.css"><link rel="stylesheet" href="/d/wooldridge/assets/css/tos.css"><link rel="stylesheet" href="/d/wooldridge/assets/css/klc.css">
+<style>:root{--charcoal:#111315;--steel:#2a2f35;--gray:#8b939c;--white:#ffffff;--orange:#f26a1b;}</style>
+<style id="demo-css">
+.dm-bar{position:sticky;top:0;z-index:9999;display:flex;flex-wrap:wrap;align-items:stretch;gap:0;background:#0a0a0b;border-bottom:2px solid #f26a1b;font:600 12px/1.2 "Barlow Condensed","Arial Narrow",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#e9e7e3;max-width:100vw;box-sizing:border-box}
+.dm-bar *{box-sizing:border-box}
+.dm-msg b{margin-right:.35em}
+.adm>.dm-bar{grid-column:1/-1;align-self:start}.adm:has(>.dm-bar){grid-template-rows:auto 1fr;padding-top:0}@media(min-width:901px){.adm:has(>.dm-bar) .side{top:56px;height:calc(100vh - 56px)}}
+.k-poster .vc{display:none}
+.dm-tag{background:#f26a1b;color:#0a0a0b;font-weight:800;padding:8px 10px;letter-spacing:.16em;display:flex;align-items:center}
+.dm-msg{padding:8px 10px;display:flex;align-items:center;color:#c9c6c0;flex:1 1 180px;min-width:0}
+.dm-msg b{color:#fff;font-weight:700}
+.dm-links{display:flex;flex-wrap:wrap;align-items:stretch}
+.dm-links a,.dm-links summary,.dm-links button{display:flex;align-items:center;padding:8px 10px;color:#e9e7e3;text-decoration:none;border-left:1px solid #26282c;background:none;border-top:0;border-right:0;border-bottom:0;font:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer;list-style:none;min-height:34px}
+.dm-links summary::-webkit-details-marker{display:none}
+.dm-links a:hover,.dm-links summary:hover,.dm-links button:hover{color:#f26a1b}
+.dm-links a.dm-hot{color:#f26a1b}
+.dm-roles{position:relative}
+.dm-roles[open] .dm-menu{display:block}
+.dm-menu{display:none;position:absolute;right:0;top:100%;background:#111214;border:1px solid #26282c;border-top:2px solid #f26a1b;min-width:230px;z-index:10000}
+.dm-menu form{margin:0}
+.dm-menu button{width:100%;border-left:0 !important;border-bottom:1px solid #26282c !important;justify-content:flex-start;padding:12px 14px !important;font-size:13px}
+.dm-tour{background:#111214;border-left:3px solid #f26a1b !important}
+@media (max-width:640px){.dm-msg{flex-basis:100%;order:3;border-top:1px solid #26282c;font-size:11px}.dm-links{flex:1;justify-content:flex-end}.dm-menu{right:0;left:auto}}
+@media print{.dm-bar{display:none}}
+</style><meta name="copyright" content="KLC Automation LLC"></head><body class="adm"><div class="dm-bar" role="note"><span class="dm-tag">Demo</span><span class="dm-msg"><b>Sample numbers.</b> Nothing is really sent. Texts, emails and payments are previews behind approvals.</span><span class="dm-links"><a href="/d/wooldridge/">Demo home</a><details class="dm-roles"><summary>Switch role ▾</summary><div class="dm-menu"><form data-go="/d/wooldridge/dispatch/" onsubmit="return false"><input type="hidden" name="next" value="/admin/dispatch/board"><button>Owner</button></form><form data-go="/d/wooldridge/dispatch/" onsubmit="return false"><input type="hidden" name="next" value="/admin/dispatch/board"><button>Office</button></form><form data-go="/d/wooldridge/dispatch/" onsubmit="return false"><input type="hidden" name="next" value="/admin/dispatch/board"><button>Dispatcher ✓</button></form><form data-go="/d/wooldridge/dispatch/" onsubmit="return false"><input type="hidden" name="next" value="/admin/dispatch/board"><button>KLC Admin (2nd approver)</button></form><form data-go="/d/wooldridge/dispatch/" onsubmit="return false"><input type="hidden" name="next" value="/admin/dispatch/board"><button>Driver</button></form><form data-go="/d/wooldridge/dispatch/" onsubmit="return false"><input type="hidden" name="next" value="/admin/dispatch/board"><button>Sales (car lot)</button></form><form data-go="/d/wooldridge/lot/site/" onsubmit="return false"><button>Car buyer (signed out)</button></form></div></details><a class="dm-hot" href="/d/wooldridge/note/">Feedback</a></span></div>
+<aside class="side"><input type="checkbox" id="navt" class="navt" hidden="">
+  <div class="side-top"><div class="tos-brand"><div class="tos-mark">T<span>OS</span></div><div><b>Transportation O.S.</b><small>Built by KLC Works</small></div></div><label for="navt" class="navbtn">Menu<small>Dispatch &amp; Ops</small></label></div>
+  <div class="sidebody">
+  <div class="tenant">Tenant: <b>Wooldridge Construction Group</b></div>
+  <nav><a class="" href="/d/wooldridge/command-center/">Command Center</a><a class="" href="/d/wooldridge/note/"><em class="step">3</em>Recruiting</a><a class="on" href="/d/wooldridge/dispatch/"><em class="step">5</em>Dispatch &amp; Ops</a><div class="subnav"><a class="on" href="/d/wooldridge/dispatch/">Daily board</a><a class="" href="/d/wooldridge/note/">Ticket review</a><a class="" href="/d/wooldridge/note/">Customers &amp; jobs</a><a class="" href="/d/wooldridge/note/">Trucks &amp; DVIR</a><a class="" href="/d/wooldridge/note/">All tickets</a><a class="" href="/d/wooldridge/note/">Loads</a></div><a class="" href="/d/wooldridge/note/">Approvals<em class="badge-n">3</em></a></nav>
+  <div class="whoami">Demo Dispatcher<small>Dispatcher · dispatcher@wooldridge.test</small></div>
+  <form data-note="1" onsubmit="return false"><button class="linkbtn">Log out</button></form>
+  </div>
+</aside>
+<main class="admmain"><h1 class="pagetitle">Dispatch board</h1><div id="d-msg"></div>
+<div class="d-top"><nav class="d-tabs"><a class="on" href="/d/wooldridge/dispatch/">Today<small>Mon, 12/7</small></a><a class="" href="/d/wooldridge/dispatch/">Tomorrow<small>Tue, 12/8</small></a></nav>
+<div class="k-stats d-stats"><div><b class="hot">3</b><span>Trucks out</span></div><div><b>9</b><span>Idle, in service</span></div><div><b class="hot">1</b><span>Out of service</span></div><div><b>0</b><span>Drivers free</span></div></div>
+<form data-note="1" onsubmit="return false"><input type="hidden" name="date" value="2026-12-07"><button class="btn sec" disabled="">No new assignments to text</button><small class="muted d-sub">New or changed jobs show up here</small></form></div>
+<div class="d-wrap" data-date="2026-12-07" data-edit="1"><aside class="d-rail"><h4>Drivers <span>3</span></h4><div class="d-empty">Everyone is out</div>
+<h4>Idle trucks <span>9</span></h4><div class="d-chip trk" draggable="true" data-truckchip="4"><b>#104</b><small>Tractor + End Dump · Manual 13-spd</small></div><div class="d-chip trk" draggable="true" data-truckchip="5"><b>#105</b><small>Tractor + Flatbed · Manual 10-spd</small></div><div class="d-chip trk" draggable="true" data-truckchip="6"><b>#106</b><small>Dump Truck · Manual 10-spd</small></div><div class="d-chip trk" draggable="true" data-truckchip="7"><b>#107</b><small>Tractor + Lowboy/RGN · Manual 18-spd</small></div><div class="d-chip trk" draggable="true" data-truckchip="8"><b>#108</b><small>Dump Truck · Manual 10-spd · PM OVERDUE</small></div><div class="d-chip trk" draggable="true" data-truckchip="9"><b>#109</b><small>Tractor + End Dump · Manual 13-spd</small></div><div class="d-chip trk" draggable="true" data-truckchip="10"><b>#110</b><small>Tractor + Flatbed · Manual 13-spd</small></div><div class="d-chip trk" draggable="true" data-truckchip="11"><b>#111</b><small>Dump Truck · Manual 10-spd</small></div><div class="d-chip trk" draggable="true" data-truckchip="13"><b>#113</b><small>Tractor + Lowboy/RGN · Manual 18-spd</small></div>
+<h4>Out of service <span>1</span></h4><div class="d-chip trk bad" data-truckchip="12"><b>#112</b><small>Tractor + End Dump · Manual 13-spd · OUT OF SERVICE</small></div>
+<p class="d-fine">Drag a driver onto a job. Their seated truck comes along. Drag a truck onto a card to swap it. Blocks: not seated, DQ / med card expired, truck out of service, double-booked, E restriction on a manual. Hours checks are short-haul awareness only (395.1(e)), not an ELD.</p></aside>
+<div class="d-lanes"><section class="d-lane" data-job="3">
+<header><div class="k-lbl">Dump · Demo Quarry Materials</div><h3>Demo Fill dirt, Charlestown pad</h3>
+<div class="d-meta">Market St &amp; Main Cross St, Charlestown, IN 47111<br>Per load <b class="ph">$325.00/load</b> · Fill dirt, on-site cut to pad</div>
+</header>
+<div class="d-drop"><div class="d-empty">Drag a driver here</div></div>
+<form class="d-add" data-note="1" onsubmit="return false"><input type="hidden" name="date" value="2026-12-07"><input type="hidden" name="job_id" value="3">
+<select name="driver_id" aria-label="Driver" required=""><option value="">Driver…</option></select>
+<select name="truck_id" aria-label="Truck"><option value="">Own truck</option><option value="4">#104</option><option value="5">#105</option><option value="6">#106</option><option value="7">#107</option><option value="8">#108</option><option value="9">#109</option><option value="10">#110</option><option value="11">#111</option><option value="13">#113</option></select>
+<input name="start_time" value="07:00" aria-label="Start" class="d-time"><button class="btn sm">Add</button></form></section><section class="d-lane" data-job="2">
+<header><div class="k-lbl">Dump · Demo Ohio Valley Sitework LLC</div><h3>Demo River Ridge Lot 7, #57 stone</h3>
+<div class="d-meta">River Ridge Commerce Center, Jeffersonville, IN 47130 · PO DEMO-PO-7007<br>Per ton <b class="ph">$8.50/ton</b> · #57 stone, quarry to pad</div>
+</header>
+<div class="d-drop"><div class="d-asg" data-asg="2"><div class="d-asg-h"><b>06:30</b><span class="k-st wait">Text queued</span></div>
+<div class="d-asg-n">Demo Driver 15</div><div class="d-asg-t">Truck #101 <small>Manual 10-spd</small></div>
+
+<form class="d-inl" data-note="1" onsubmit="return false"><input type="hidden" name="date" value="2026-12-07"><input name="start_time" value="06:30" aria-label="Start time" class="d-time"><button class="btn ghost sm">Save</button></form><form class="d-inl" data-note="1" onsubmit="return false"><input type="hidden" name="date" value="2026-12-07"><button class="btn ghost sm">Remove</button></form></div></div>
+<form class="d-add" data-note="1" onsubmit="return false"><input type="hidden" name="date" value="2026-12-07"><input type="hidden" name="job_id" value="2">
+<select name="driver_id" aria-label="Driver" required=""><option value="">Driver…</option></select>
+<select name="truck_id" aria-label="Truck"><option value="">Own truck</option><option value="4">#104</option><option value="5">#105</option><option value="6">#106</option><option value="7">#107</option><option value="8">#108</option><option value="9">#109</option><option value="10">#110</option><option value="11">#111</option><option value="13">#113</option></select>
+<input name="start_time" value="06:30" aria-label="Start" class="d-time"><button class="btn sm">Add</button></form></section><section class="d-lane" data-job="1">
+<header><div class="k-lbl">Dump · Demo Ridge Paving Co.</div><h3>Demo SR 62 Resurfacing, millings haul</h3>
+<div class="d-meta">SR 62 at Salem-Noble Rd, Charlestown, IN 47111 · PO DEMO-PO-6201<br>Hourly <b class="ph">$115.00/hr</b> · min 4 h · Asphalt millings to stockpile</div>
+</header>
+<div class="d-drop"><div class="d-asg" data-asg="3"><div class="d-asg-h"><b>06:00</b><span class="k-st go">On site</span></div>
+<div class="d-asg-n">Demo Driver 16</div><div class="d-asg-t">Truck #102 <small>Manual 10-spd</small></div>
+
+</div></div>
+<form class="d-add" data-note="1" onsubmit="return false"><input type="hidden" name="date" value="2026-12-07"><input type="hidden" name="job_id" value="1">
+<select name="driver_id" aria-label="Driver" required=""><option value="">Driver…</option></select>
+<select name="truck_id" aria-label="Truck"><option value="">Own truck</option><option value="4">#104</option><option value="5">#105</option><option value="6">#106</option><option value="7">#107</option><option value="8">#108</option><option value="9">#109</option><option value="10">#110</option><option value="11">#111</option><option value="13">#113</option></select>
+<input name="start_time" value="06:00" aria-label="Start" class="d-time"><button class="btn sm">Add</button></form></section><section class="d-lane" data-job="5">
+<header><div class="k-lbl">Flatbed · Demo Ridge Paving Co.</div><h3>Demo Rebar + forms, Clark Co. bridge deck</h3>
+<div class="d-meta">Bethany Rd bridge, Sellersburg, IN 47172 · PO DEMO-PO-4418<br>Per load <b class="ph">$275.00/load</b> · Rebar bundles, deck forms</div>
+</header>
+<div class="d-drop"><div class="d-empty">Drag a driver here</div></div>
+<form class="d-add" data-note="1" onsubmit="return false"><input type="hidden" name="date" value="2026-12-07"><input type="hidden" name="job_id" value="5">
+<select name="driver_id" aria-label="Driver" required=""><option value="">Driver…</option></select>
+<select name="truck_id" aria-label="Truck"><option value="">Own truck</option><option value="4">#104</option><option value="5">#105</option><option value="6">#106</option><option value="7">#107</option><option value="8">#108</option><option value="9">#109</option><option value="10">#110</option><option value="11">#111</option><option value="13">#113</option></select>
+<input name="start_time" value="07:30" aria-label="Start" class="d-time"><button class="btn sm">Add</button></form></section><section class="d-lane" data-job="4">
+<header><div class="k-lbl">Lowboy / heavy haul · Demo Ohio Valley Sitework LLC</div><h3>Demo Excavator move, Sellersburg yard to Henryville</h3>
+<div class="d-meta">Henryville, IN 47126 · PO DEMO-PO-4410<br>Hourly <b class="ph">$145.00/hr</b> · min 4 h · 36-ton excavator</div>
+<div class="d-permit">Oversize permit needed? Check before the move. Note only.</div></header>
+<div class="d-drop"><div class="d-asg" data-asg="4"><div class="d-asg-h"><b>05:30</b><span class="k-st go">Done</span></div>
+<div class="d-asg-n">Demo Driver 17</div><div class="d-asg-t">Truck #103 <small>Manual 18-spd</small></div>
+
+</div></div>
+<form class="d-add" data-note="1" onsubmit="return false"><input type="hidden" name="date" value="2026-12-07"><input type="hidden" name="job_id" value="4">
+<select name="driver_id" aria-label="Driver" required=""><option value="">Driver…</option></select>
+<select name="truck_id" aria-label="Truck"><option value="">Own truck</option><option value="4">#104</option><option value="5">#105</option><option value="6">#106</option><option value="7">#107</option><option value="8">#108</option><option value="9">#109</option><option value="10">#110</option><option value="11">#111</option><option value="13">#113</option></select>
+<input name="start_time" value="07:00" aria-label="Start" class="d-time"><button class="btn sm">Add</button></form></section></div></div>
+<div class="klc-legal" style="display:block;box-sizing:border-box;width:100%;margin:0;padding:10px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid rgba(255,255,255,.06);background:transparent;color:#8a8780;font:400 12px/1.45 'Barlow Condensed','Arial Narrow',sans-serif;letter-spacing:.03em;text-align:center;text-transform:none;overflow-wrap:break-word">© 2026 KLC Automation LLC. Confidential demo. Proprietary software, not for copying or redistribution.</div></main>
+
+<script>
+(function(){
+  var NOTE = "/d/wooldridge/note/";
+  function toast(t){
+    var el = document.getElementById('klc-static-note');
+    if(!el){ el = document.createElement('div'); el.id='klc-static-note';
+      el.style.cssText='position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:99999;max-width:92vw;background:#111;color:#fff;border:2px solid #ff6a00;padding:12px 16px;font:600 15px/1.35 Barlow,Arial,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.5)';
+      document.body.appendChild(el); }
+    el.innerHTML = t; el.style.display='block';
+    clearTimeout(el._t); el._t = setTimeout(function(){ el.style.display='none'; }, 5000);
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('button'); if (!b) return;
+    var f = b.form || (b.closest && b.closest('form')); if (!f) return;
+    if (f.hasAttribute('data-go')) { e.preventDefault(); location.href = f.getAttribute('data-go'); return; }
+    if (f.hasAttribute('data-note')) { e.preventDefault(); toast('This is a saved demo copy, so nothing is submitted or saved here. <a href="' + NOTE + '" style="color:#ff6a00">More</a>'); }
+  }, true);
+  document.addEventListener('submit', function(e){
+    var f = e.target; e.preventDefault();
+    if (f.hasAttribute('data-go')) { location.href = f.getAttribute('data-go'); return; }
+    toast('This is a saved demo copy, so nothing is submitted or saved here. <a href="' + NOTE + '" style="color:#ff6a00">More</a>');
+  }, true);
+  document.addEventListener('change', function(e){
+    var t = e.target;
+    if (t && (t.matches('select.stagesel') || (t.form && t.form.hasAttribute('data-note') && t.tagName==='SELECT' && t.hasAttribute('onchange')))) {
+      toast('This is a saved demo copy, so changes are not saved here.');
+    }
+  }, true);
+})();
+</script>
+</body></html>
